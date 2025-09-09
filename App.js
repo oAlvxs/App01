@@ -11,6 +11,7 @@ export default function App() {
           <View style={mascara.cx}></View>
           <Text style={mascara.cidade}> Suzano </Text>
           <View style={mascara.cx2}></View>
+        <Text>Usando o GitHub Desktop na aula do prof Anselmo</Text>
     </SafeAreaView>
   );
 }
